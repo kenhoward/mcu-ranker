@@ -1,3 +1,5 @@
+import NewListButton from "@/app/components/NewListButton";
+
 export default function Home() {
   const currentYear = () => new Date().getFullYear();
 
@@ -19,9 +21,7 @@ export default function Home() {
             <p className="mt-2 text-sm text-zinc-300">
               Create a list and drag titles into order.
             </p>
-            <button className="mt-4 inline-flex items-center justify-center rounded-xl bg-zinc-50 px-4 py-2 text-sm font-medium text-zinc-950 hover:bg-zinc-200">
-              New list
-            </button>
+            <NewListButton />
           </div>
         </section>
 
